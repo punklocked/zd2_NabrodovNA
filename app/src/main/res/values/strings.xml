@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">zd2_1_Nabrodov</string>
+    <string name="discussion">Обсуждения</string>
+    <string name="favorite">Избранное</string>
+    <string name="movies">Фильмы</string>
+    <string name="e_mail">E-mail</string>
+    <string name="you_example_com">you@example.com</string>
+    <string name="password">Пароль</string>
+    <string name="you_password">Ваш пароль</string>
+    <string name="enter">Войти</string>
+    <string name="login">Вход</string>
+    <string name="movie_load_error">Не удалось загрузить фильмы</string>
+    <string name="empty_movies">Список фильмов пока пуст</string>
+    <string name="removed_from_favorites">Удалено из избранного</string>
+    <string name="fill_all_fields">Введите почту и пароль</string>
+</resources>

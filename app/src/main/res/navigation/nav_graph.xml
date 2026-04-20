@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loadingActivity">
+
+    <activity
+        android:id="@+id/loadingActivity"
+        android:name="com.example.zd2_1_nabrodov.LoadingActivity"
+        android:label="@string/app_name">
+        <action
+            android:id="@+id/action_loading_to_login"
+            app:destination="@id/loginActivity" />
+    </activity>
+
+    <activity
+        android:id="@+id/loginActivity"
+        android:name="com.example.zd2_1_nabrodov.LoginActivity"
+        android:label="@string/login">
+        <action
+            android:id="@+id/action_login_to_main"
+            app:destination="@id/mainActivity" />
+    </activity>
+
+    <activity
+        android:id="@+id/mainActivity"
+        android:name="com.example.zd2_1_nabrodov.MainActivity"
+        android:label="@string/app_name">
+        <action
+            android:id="@+id/action_main_to_discussions"
+            app:destination="@id/discussionsActivity" />
+        <action
+            android:id="@+id/action_main_to_movies"
+            app:destination="@id/moviesActivity" />
+        <action
+            android:id="@+id/action_main_to_favorites"
+            app:destination="@id/favoriteMoviesActivity" />
+    </activity>
+
+    <activity
+        android:id="@+id/discussionsActivity"
+        android:name="com.example.zd2_1_nabrodov.DiscussionsActivity"
+        android:label="@string/discussion" />
+
+    <activity
+        android:id="@+id/moviesActivity"
+        android:name="com.example.zd2_1_nabrodov.MoviesActivity"
+        android:label="@string/movies" />
+
+    <activity
+        android:id="@+id/favoriteMoviesActivity"
+        android:name="com.example.zd2_1_nabrodov.FavoriteMoviesActivity"
+        android:label="@string/favorite" />
+</navigation>
